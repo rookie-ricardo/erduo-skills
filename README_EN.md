@@ -6,6 +6,12 @@
 
 **Erduo Skills** is an AI Agent skill library — a collection of structured, composable workflow units that agents can invoke directly. Skills cover information retrieval, content processing, image tooling, and more.
 
+## Sponsor
+
+<a href="https://chartsreplay.app/">
+  <img src="assets/charts-replay.svg" alt="" width="24" height="24"> ChartsReplay
+</a>
+
 ## Installation
 
 ### Quick Install (Recommended)

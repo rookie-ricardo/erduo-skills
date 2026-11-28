@@ -6,6 +6,12 @@
 
 **Erduo Skills** 是一个 AI Agent 技能库，收录了一系列可被 Agent 直接调用的结构化技能。每个技能都是独立的、可组合的工作流单元，覆盖信息获取、内容处理、图像工具等场景。
 
+## 赞助
+
+<a href="https://chartsreplay.app/">
+  <img src="assets/charts-replay.svg" alt="" width="24" height="24"> ChartsReplay
+</a>
+
 ## 安装
 
 ### 快捷安装（推荐）
