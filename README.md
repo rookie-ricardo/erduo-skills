@@ -9,8 +9,8 @@
 ## 赞助
 
 <a href="https://chartsreplay.app/">
-  <img src="assets/charts-replay.svg" alt="" width="24" height="24"> ChartsReplay
-</a>
+  <img src="assets/charts-replay.svg" alt="Charts Replay" width="24" height="24"> <strong>Charts Replay</strong>
+</a> — 网页端 ES、NQ、黄金期货（10.9 年 1 分钟真实成交价 / B-ADJ）与 BTC/ETH 现货复盘回测平台，内置 PA/ICT 指标、双图同步与 MAE/MFE 报告。
 
 ## 安装
 

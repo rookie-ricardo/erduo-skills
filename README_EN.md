@@ -8,9 +8,9 @@
 
 ## Sponsor
 
-<a href="https://chartsreplay.app/">
-  <img src="assets/charts-replay.svg" alt="" width="24" height="24"> ChartsReplay
-</a>
+<a href="https://chartsreplay.app/en/">
+  <img src="assets/charts-replay.svg" alt="Charts Replay" width="24" height="24"> <strong>Charts Replay</strong>
+</a> — Web-based 1-minute CME futures backtesting & market replay simulator for ES, NQ, GC (10.9 years, unadjusted true prices + B-ADJ) and BTC/ETH spot, with built-in PA/ICT indicators, dual-chart sync and MAE/MFE reports.
 
 ## Installation
 
